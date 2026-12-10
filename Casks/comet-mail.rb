@@ -1,6 +1,6 @@
 cask "comet-mail" do
-  version "0.1.0"
-  sha256 "755a66587f3fef9babbb78c084c9370a2588a2f080b9bbf776a9e937b30e492a"
+  version "0.1.1"
+  sha256 "16ed6070dd108962ef4a54335746e6eded3adde417548b6860eb744d8349d8af"
 
   url "https://github.com/kugie-app/comet/releases/download/v#{version}/Comet_#{version}_universal.dmg"
   name "Comet"
